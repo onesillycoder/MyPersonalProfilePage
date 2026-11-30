@@ -1,0 +1,91 @@
+
+html{
+    background-color:hsl(180, 1%, 14%);
+    color: hsl(120, 78%, 57%);
+    font-family: Roboto, sans-serif;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+img{
+    border-radius: 100px;
+    align-self: center;
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+p{
+    color: hsl(120, 91%, 79%);
+    max-width: 50%;
+    margin: auto
+}
+ul{
+    text-align: center;
+    list-style-type: none;
+}
+li{
+    color: hsl(120, 91%, 79%);
+}
+.contact{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: hsl(180, 1%, 14%)
+}
+#whatsapp{
+    width: 200px;
+    height: 50px;
+    background-color: hsl(120, 68%, 67%);
+    text-align: center;
+    border-radius: 20px;
+    font-size: 2em;
+
+}
+#whatsapp:hover{
+    background-color: hsl(120, 78%, 57%);
+    transition: 0.59s;
+    box-shadow: 2px 2px 5px hsl(120, 91%, 79%);
+}
+#whatsapp:active{
+    background-color: hsl(120, 78%, 57%);
+    transition: 0.59s;
+    box-shadow: 2px 2px 5px hsl(120, 91%, 79%);
+}
+#email{
+    width: 200px;
+    height: 50px;
+    background-color: hsl(120, 68%, 67%);
+    text-align: center;
+    border-radius: 20px;
+    font-size: 2em;
+}
+#email:hover{
+    background-color: hsl(120, 78%, 57%);
+    transition: 0.59s;
+    box-shadow: 2px 2px 5px hsl(120, 91%, 79%);
+}
+#email:active{
+    background-color: hsl(120, 78%, 57%);
+    transition: 0.59s;
+    box-shadow: 2px 2px 5px hsl(120, 91%, 79%);
+}
+footer{
+    text-align: center;
+}
+
+@media screen and (max-width: 600px){
+    p{
+        margin-left: 5px;
+        max-width: 100%;
+    }
+}
